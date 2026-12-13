@@ -46,7 +46,7 @@ cv:
           - Summa Cum Laude, Department of Mathematics
           - Valedictorian (1st Rank), Faculty of Science
 
-    Talks:
+    Publications:
       - title: Algebras Determined by the Action of Bilinear Maps on Pairs of Inverses
         authors:
           - Utkan Utkaner
@@ -55,7 +55,8 @@ cv:
 
     Awards:
       - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
-        date: 2022
+        start_date: 2022
+        end_date: 2026
         awarder: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2022–2026)
 
       - title: TÜBİTAK 2210/A National M.Sc. Scholarship Program
