@@ -3,7 +3,7 @@ cv:
   label: Ph.D. Candidate in Mathematics
   email: uutkaner@gmail.com
   location: İzmir, Türkiye
-  summary: Department of Mathematics, Ege University. Research focus in functional identities.
+  summary: Department of Mathematics, Ege University. Research focus on Algebra and Number Theory.
 
   social_networks:
     - network: GitHub
@@ -11,8 +11,8 @@ cv:
 
   sections:
     Interests:
-      - name: Associative Rings and Algebras
-        keywords: "Rings with Polynomial Identities, Functional Identities"
+      - name: Research Areas
+        keywords: "Associative Rings and Algebras, Rings with Polynomial Identities, Functional Identities"
 
     Education:
       - institution: Ege University
@@ -22,7 +22,7 @@ cv:
         start_date: 2022
         end_date: present
         highlights:
-          - Research focus in functional identities.
+          - Research focus on functional identities.
 
       - institution: Ege University
         location: İzmir, Türkiye
@@ -46,19 +46,6 @@ cv:
           - Summa Cum Laude, Department of Mathematics
           - Valedictorian (1st Rank), Faculty of Science
 
-    Awards:
-      - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
-        date: 2022
-        awarder: TÜBİTAK
-
-      - title: TÜBİTAK 2210/A National M.Sc. Scholarship Program
-        date: 2021
-        awarder: TÜBİTAK
-
-      - title: EÇEV Merit-Based Undergraduate Scholarship
-        date: 2018
-        awarder: Aegean Contemporary Education Foundation (EÇEV)
-
     Talks:
       - title: Algebras Determined by the Action of Bilinear Maps on Pairs of Inverses
         authors:
@@ -66,8 +53,21 @@ cv:
         publisher: II. Anatolian Algebra Workshop, İzmir Institute of Technology (İYTE), İzmir, Türkiye
         releaseDate: 2026-07
 
+    Awards:
+      - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
+        date: 2022
+        awarder: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2022–2026)
+
+      - title: TÜBİTAK 2210/A National M.Sc. Scholarship Program
+        date: 2021
+        awarder: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2021–2022)
+
+      - title: EÇEV Merit-Based Undergraduate Scholarship
+        date: 2018
+        awarder: Aegean Contemporary Education Foundation (EÇEV, 2018–2020)
+
     Volunteer:
-      - company: EÇEV (Aegean Contemporary Education Foundation)
+      - company: Aegean Contemporary Education Foundation (EÇEV)
         position: Volunteer Mathematics & Computer Science Instructor
         location: İzmir, Türkiye
         start_date: 2016
@@ -75,7 +75,7 @@ cv:
 
     Skills:
       - name: Typesetting & Programming
-        keywords: "LaTeX, Python, R, C"
+        keywords: "C, LaTeX, Python, R"
 
     Languages:
       - name: Turkish
