@@ -42,9 +42,10 @@ cv:
         studyType: B.Sc.
         start_date: 2016
         end_date: 2020
-        score: "3.90 / 4.00 (Summa Cum Laude)"
+        score: "3.90 / 4.00"
         highlights:
-          - Ranked 1st among all graduating students in the Faculty of Science.
+       - Summa Cum Laude, Department of Mathematics
+       - Valedictorian (1st Rank), Faculty of Science
 
     Awards:
       - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
@@ -54,14 +55,6 @@ cv:
       - title: TÜBİTAK 2210/A National M.Sc. Scholarship Program
         date: 2021 - 2022
         awarder: TÜBİTAK
-
-      - title: Valedictorian (1st Rank), Faculty of Science
-        date: 2020
-        awarder: Ege University
-
-      - title: Summa Cum Laude, Department of Mathematics
-        date: 2020
-        awarder: Ege University
 
       - title: EÇEV Merit-Based Undergraduate Scholarship
         date: 2018 - 2020
