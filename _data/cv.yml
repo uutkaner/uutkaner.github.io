@@ -56,15 +56,15 @@ cv:
         date: 2026-07
 
     Awards:
-      - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
+      - name: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
         date: 2022
         summary: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2022–2026)
 
-      - title: TÜBİTAK 2210/A National M.Sc. Scholarship Program
+      - name: TÜBİTAK 2210/A National M.Sc. Scholarship Program
         date: 2021
         summary: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2021–2022)
 
-      - title: EÇEV Merit-Based Undergraduate Scholarship
+      - name: EÇEV Merit-Based Undergraduate Scholarship
         date: 2018
         summary: Aegean Contemporary Education Foundation (EÇEV, 2018–2020)
 
