@@ -1,26 +1,24 @@
 cv:
   name: Utkan Utkaner
-  headline: Ph.D. Candidate in Mathematics
+  label: Ph.D. Candidate in Mathematics
   email: uutkaner@gmail.com
   location: İzmir, Türkiye
+  summary: Department of Mathematics, Ege University. Research focus on Algebra and Number Theory.
 
   social_networks:
     - network: GitHub
       username: uutkaner
 
   sections:
-    Summary:
-      - Department of Mathematics, Ege University. Research focus on Algebra and Number Theory.
-
     Interests:
-      - label: Research Areas
-        details: Associative Rings and Algebras, Rings with Polynomial Identities, Functional Identities
+      - name: Research Areas
+        keywords: "Associative Rings and Algebras, Rings with Polynomial Identities, Functional Identities"
 
     Education:
       - institution: Ege University
         location: İzmir, Türkiye
         area: Mathematics
-        degree: Ph.D.
+        studyType: Ph.D.
         start_date: 2022
         end_date: present
         highlights:
@@ -29,22 +27,22 @@ cv:
       - institution: Ege University
         location: İzmir, Türkiye
         area: Mathematics
-        degree: M.Sc.
+        studyType: M.Sc.
         start_date: 2020
         end_date: 2022
+        score: "3.64 / 4.00"
         highlights:
-          - "GPA: 3.64 / 4.00"
           - "Thesis: Commuting and Centralizing Maps on Prime and Semiprime Rings"
           - "Advisor: Assoc. Prof. Çağrı Demir"
 
       - institution: Ege University
         location: İzmir, Türkiye
         area: Mathematics
-        degree: B.Sc.
+        studyType: B.Sc.
         start_date: 2016
         end_date: 2020
+        score: "3.90 / 4.00"
         highlights:
-          - "GPA: 3.90 / 4.00"
           - Summa Cum Laude, Department of Mathematics
           - Valedictorian (1st Rank), Faculty of Science
 
@@ -52,21 +50,21 @@ cv:
       - title: Algebras Determined by the Action of Bilinear Maps on Pairs of Inverses
         authors:
           - Utkan Utkaner
-        journal: II. Anatolian Algebra Workshop, İzmir Institute of Technology (İYTE), İzmir, Türkiye
-        date: 2026-07
+        publisher: II. Anatolian Algebra Workshop, İzmir Institute of Technology (İYTE), İzmir, Türkiye
+        releaseDate: 2026-07
 
     Awards:
-      - name: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
+      - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
         date: 2022
-        summary: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2022–2026)
+        awarder: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2022–2026)
 
-      - name: TÜBİTAK 2210/A National M.Sc. Scholarship Program
+      - title: TÜBİTAK 2210/A National M.Sc. Scholarship Program
         date: 2021
-        summary: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2021–2022)
+        awarder: Scientific and Technological Research Council of Türkiye (TÜBİTAK, 2021–2022)
 
-      - name: EÇEV Merit-Based Undergraduate Scholarship
+      - title: EÇEV Merit-Based Undergraduate Scholarship
         date: 2018
-        summary: Aegean Contemporary Education Foundation (EÇEV, 2018–2020)
+        awarder: Aegean Contemporary Education Foundation (EÇEV, 2018–2020)
 
     Volunteer:
       - company: Aegean Contemporary Education Foundation (EÇEV)
@@ -76,13 +74,13 @@ cv:
         end_date: 2020
 
     Skills:
-      - label: Typesetting & Programming
-        details: C, LaTeX, Python, R
+      - name: Typesetting & Programming
+        keywords: "C, LaTeX, Python, R"
 
     Languages:
-      - label: Turkish
-        details: Native
-      - label: English
-        details: Upper-Intermediate
-      - label: Russian
-        details: Basic
+      - name: Turkish
+        summary: Native
+      - name: English
+        summary: Upper-Intermediate
+      - name: Russian
+        summary: Basic
