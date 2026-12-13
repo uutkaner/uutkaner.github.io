@@ -10,6 +10,10 @@ cv:
     - network: GitHub
       username: uutkaner
 
+  Interests:
+      - name: Research Areas
+        keywords: "Associative Rings and Algebras, Rings with Polynomial Identities, Functional Identities"
+
   sections:
     Education:
       - institution: Ege University
@@ -19,7 +23,7 @@ cv:
         start_date: 2022
         end_date: Present
         highlights:
-          - Research focus in Algebra and Number Theory.
+          - Research focus in functional identities.
 
       - institution: Ege University
         location: İzmir, Türkiye
@@ -42,11 +46,6 @@ cv:
         highlights:
           - Ranked 1st among all graduating students in the Faculty of Science.
 
-    Talks:
-      - title: Algebras Determined by the Action of Bilinear Maps on Pairs of Inverses
-        publisher: II. Anatolian Algebra Workshop, İzmir Institute of Technology (İYTE), İzmir, Türkiye
-        releaseDate: 2026-07
-
     Awards:
       - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
         date: 2022 - 2026
@@ -68,14 +67,17 @@ cv:
         date: 2018 - 2020
         awarder: Aegean Contemporary Education Foundation (EÇEV)
 
+    Talks:
+      - title: Algebras Determined by the Action of Bilinear Maps on Pairs of Inverses
+        publisher: II. Anatolian Algebra Workshop, İzmir Institute of Technology (İYTE), İzmir, Türkiye
+        releaseDate: 2026-07
+
     Volunteer:
       - company: EÇEV (Aegean Contemporary Education Foundation)
         position: Volunteer Mathematics & Computer Science Instructor
         location: İzmir, Türkiye
         start_date: 2016
         end_date: 2020
-        highlights:
-          - Taught mathematics and computer science to students.
 
     Skills:
       - name: Typesetting & Programming
