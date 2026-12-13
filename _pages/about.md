@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. candidate in the [Department of Mathematics](https://mat.ege.edu.tr/) at [Ege University](https://www.ege.edu.tr/) in İzmir, Türkiye.
+I am a Ph.D. candidate in the [Department of Mathematics](https://matematik.ege.edu.tr/) at [Ege University](https://www.ege.edu.tr/) in İzmir, Türkiye.
 
 My research lies in **Algebra and Number Theory**, specializing in **Associative Rings and Algebras**—with an emphasis on **Rings with Polynomial Identities** and, in particular, **Functional Identities**.
 
