@@ -3,25 +3,24 @@ cv:
   label: Ph.D. Candidate in Mathematics
   email: uutkaner@gmail.com
   location: İzmir, Türkiye
-  image: ""
-  summary: Ph.D. Candidate in Mathematics at Ege University focusing on Algebra and Number Theory.
+  summary: Department of Mathematics, Ege University. Research focus in functional identities.
 
   social_networks:
     - network: GitHub
       username: uutkaner
 
-  Interests:
-      - name: Research Areas
-        keywords: "Associative Rings and Algebras, Rings with Polynomial Identities, Functional Identities"
-
   sections:
+    Interests:
+      - name: Associative Rings and Algebras
+        keywords: "Rings with Polynomial Identities, Functional Identities"
+
     Education:
       - institution: Ege University
         location: İzmir, Türkiye
         area: Mathematics
         studyType: Ph.D.
         start_date: 2022
-        end_date: Present
+        end_date: present
         highlights:
           - Research focus in functional identities.
 
@@ -44,24 +43,26 @@ cv:
         end_date: 2020
         score: "3.90 / 4.00"
         highlights:
-       - Summa Cum Laude, Department of Mathematics
-       - Valedictorian (1st Rank), Faculty of Science
+          - Summa Cum Laude, Department of Mathematics
+          - Valedictorian (1st Rank), Faculty of Science
 
     Awards:
       - title: TÜBİTAK 2211-E National Ph.D. Scholarship Program for Former Undergraduate and M.Sc./M.A. Scholars
-        date: 2022 - 2026
+        date: 2022
         awarder: TÜBİTAK
 
       - title: TÜBİTAK 2210/A National M.Sc. Scholarship Program
-        date: 2021 - 2022
+        date: 2021
         awarder: TÜBİTAK
 
       - title: EÇEV Merit-Based Undergraduate Scholarship
-        date: 2018 - 2020
+        date: 2018
         awarder: Aegean Contemporary Education Foundation (EÇEV)
 
     Talks:
       - title: Algebras Determined by the Action of Bilinear Maps on Pairs of Inverses
+        authors:
+          - Utkan Utkaner
         publisher: II. Anatolian Algebra Workshop, İzmir Institute of Technology (İYTE), İzmir, Türkiye
         releaseDate: 2026-07
 
@@ -74,7 +75,7 @@ cv:
 
     Skills:
       - name: Typesetting & Programming
-        keywords: "C, LaTeX, Python, R"
+        keywords: "LaTeX, Python, R, C"
 
     Languages:
       - name: Turkish
