@@ -132,7 +132,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Signals # blog_name will be displayed in your blog page
-blog_description: Verified mathematical breakthroughs and sorry-free Lean 4 formalization milestones.
+blog_description: 
 permalink: /signals/:year/:title/
 lsi: false # produce an index for related posts
 
