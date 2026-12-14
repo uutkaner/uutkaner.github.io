@@ -204,6 +204,9 @@ collections:
     output: true
   teachings:
     output: true
+  signals:
+    output: true
+    permalink: /signals/:title/
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
