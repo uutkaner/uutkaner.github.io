@@ -1,6 +1,6 @@
 ---
 layout: default
-permalink: /signals/
+permalink: /blog/
 title: signals
 nav: true
 nav_order: 1
